@@ -69,6 +69,7 @@ const RenderingListChallenge = () => {
                     </div>
 
                     <div className="all_btns">
+                    {/* mapping Components : */}
                         {
                             btns.map((btn) => {
                                 return (
